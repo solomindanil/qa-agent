@@ -1,5 +1,7 @@
 # QA agent workspace
 
+> **Frozen (2026-12-08).** This repository is read-only reference material. Product QA now runs from the `nuanu-qa` plugin in [NuanuFlowQA](https://github.com/solomindanil/NuanuFlowQA) (`.claude/skills/nuanu-qa`). Do not start new campaigns, registrations or qualification work here; carry useful references over to `nuanu-qa` instead.
+
 This repository delivers source and guidance for agent-led product QA. An agent designs and investigates checks; the selected product pack and existing tools execute bounded work, retain evidence and apply their own verdict rules. It is a source workspace, not a universal runner or a ready-made product session.
 
 ## Start from a clone
